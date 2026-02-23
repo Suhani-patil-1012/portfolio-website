@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .about, .projects, .contact {
+            background: rgba(255, 255, 255, 0.1);
+            margin: 20px 0;
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .project-card {
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            transition: 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: scale(1.05);
+            background: rgba(255,255,255,0.3);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: white;
+            color: #764ba2;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .btn:hover {
+            background: #f1f1f1;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Your Name</h1>
+    <p>Web Developer | Designer | Creator</p>
+    <a href="#contact" class="btn">Hire Me</a>
+</header>
+
+<section class="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm a passionate developer who loves building beautiful and functional websites. I specialize in front-end development and modern web technologies.</p>
+</section>
+
+<section class="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-card">
+        <h3>Project One</h3>
+        <p>A cool website built using HTML, CSS and JavaScript.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>Project Two</h3>
+        <p>An interactive app with modern UI design.</p>
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: your.email@example.com</p>
+</section>
+
+<footer>
+    © 2026 Your Name | All Rights Reserved
+</footer>
+
+</body>
+</html>
